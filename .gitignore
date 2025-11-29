@@ -1,0 +1,19 @@
+# Ignore large model files
+*.pkl
+*.pt
+*.bin
+*.safetensors
+
+# Ignore model folders
+models/
+hf_export/
+artifact_for_share/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
